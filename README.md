@@ -13,7 +13,7 @@
 ### 👨‍💻 About me
 
 - 🤖 Built production **LLM features** for **[Stammer.ai](https://stammer.ai)**, a multi-tenant AI agent platform, at EvolveEdge Technologies: model failover across OpenAI, Anthropic and xAI, real-time token streaming, RAG pipelines (Pinecone) and **MCP connectors** secured with OAuth 2.1
-- 🔎 Build and **evaluate** retrieval systems: [WerkFlow](https://github.com/Husnain-allly/werkflow), hybrid BM25 + pgvector RAG benchmarked on TechQA (Recall@5 0.66 → 0.71), running fully local with Ollama
+- 🔎 Build and **evaluate** retrieval systems: [WerkFlow](https://github.com/Husnain-allly/werkflow) ([live demo](https://werkflow.amplify.app)), hybrid BM25 + pgvector RAG benchmarked on TechQA (Recall@5 0.66 → 0.71), running fully local with Ollama
 - 🧱 Full-stack backbone: Django REST Framework, React/TypeScript, PostgreSQL, Redis, async workers
 - 💳 Built **Stripe billing and wallet workflows** with PostgreSQL row locks and idempotency, so customers are never charged twice
 - 🛠️ Previously built OpenAPI-based SDK generation workflows across 7 languages at **APIMatic**
@@ -42,7 +42,7 @@ OpenAI · Anthropic · xAI · Ollama (Qwen) · MCP · Hybrid RAG (BM25, pgvector
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Stammer.ai**](https://stammer.ai) | Production multi-tenant AI agent platform (work at EvolveEdge): LLM failover, streaming, RAG, MCP tool connectors, Stripe billing | Django REST, React/TS, PostgreSQL, Redis |
-| [**WerkFlow**](https://github.com/Husnain-allly/werkflow) | Evaluated RAG for tech support over 28k docs: hybrid retrieval, fine-tuned embeddings, a confidence gate for "not found", human-approved replies and an MCP server; local LLM at €0 | Python, pgvector, Ollama, FastAPI, MCP |
+| [**WerkFlow**](https://github.com/Husnain-allly/werkflow) · [live demo](https://werkflow.amplify.app) | Evaluated RAG for tech support over 28k docs: hybrid retrieval, fine-tuned embeddings, a confidence gate for "not found", human-approved replies and an MCP server; local LLM at €0 | Python, pgvector, Ollama, FastAPI, MCP |
 | [**SpecBot**](https://github.com/Husnain-allly/SpecBot) | Final-year project: turns sequential C/C++ code into parallel OpenMP code using parsing and dependency analysis | C/C++, OpenMP, Python, Flask |
 | [**Al Noor EdTech**](https://alnooredtech.com/) | Full-stack product I built and deployed alone, with authentication, admin workflows and checkout via PayPal, Safepay and cash on delivery | React, Node/Express, Firebase |
 | [**Auto Timetable Generation**](https://github.com/Husnain-allly/Auto-Timetable-Generation) | Genetic algorithm that builds clash-free weekly timetables | Python, Docker |
